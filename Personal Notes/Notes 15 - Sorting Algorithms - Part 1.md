@@ -86,3 +86,32 @@
 - Unlike merge sort where we to merge the sorted sequence, here it automatically solves its self by making the problem smaller and smaller.
 
 - Another thing to keep in mind, is that the WORST time complexity of Quicksort is O(n^2). HOWEVER, in traditional practice and on AVERAGE, this algorithm takes O(nlogn).
+
+## In-Place Quick Sort Algorithm (Array Based)
+- If the index of left is greater or equal to right index that means one of two things:
+    - We only have one element in the sub-array
+    - We have NO elements in the sub-array
+- This method utilizes a two way partition implementation
+- We can also do this method using a tree based implementation
+    - Start by partitioning the groups
+    - Once you reach a leaf size of 1 concatenate the lists until u reach the root
+
+### Procedure:
+1) First we put the pivot at the end of the array
+2) Then in the sub-array not including the pivot we have two pointers left and right
+    - Left is at the start of the sub-array
+    - Right is at the end of the sub-array
+    - Sub-array is the one not including the partition
+3) if the current index of left/ right is pointing at an element that is in the correct side then:
+    - Left goes up by one
+    - Right goes down by one
+4) if the current index is incorrect keep the pointer to it in its place and check out the other pointer
+5) if the OTHER pointer is also incorrect, SWAP the elements pointed to by both pointers and continue the same process.
+
+## Bucket Sort
+- If we have a list of student with names and we want to sort them, we would sort them by checking the first letter of their name and then we would put them in the appropriate pile of names.
+- Once we are done we collect the student in the alphabetical pile order.
+
+- It takes O(n) to place each element in the correct bucket
+- and O(n + N) to retrieve
+    - Where big N is the number of piles/buckets
