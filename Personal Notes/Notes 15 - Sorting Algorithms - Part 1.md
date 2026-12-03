@@ -96,6 +96,8 @@
     - Start by partitioning the groups
     - Once you reach a leaf size of 1 concatenate the lists until u reach the root
 
+- IMPORTANT: When a right pointer points to an element that is equal to the pivot that is OKAY you can naturally move the right pointer down by one HOWEVER if the left pointer points to an element that is equal to the pivot, then that one will eventually need to be swapped with the right pointer element when both the pointers point to invalid values!
+
 ### Procedure:
 1) First we put the pivot at the end of the array
 2) Then in the sub-array not including the pivot we have two pointers left and right
@@ -115,3 +117,42 @@
 - It takes O(n) to place each element in the correct bucket
 - and O(n + N) to retrieve
     - Where big N is the number of piles/buckets
+
+## Sorting Stability:
+- This means that when you sort a sequence of elements, if there are two or more element of the same key, are their values preserved in the same order.
+
+- Example: (1, a), (2, b), (1, c), the stable sorted sequence must be (1, a), (1, c), (2, b)
+
+### Sorting Algorithms that are Stable:
+- Insertion Sort
+- Bucket Sort
+
+### Sorting Algorithms that are NOT Stable:
+- Quick Sort
+- Selection Sort
+- Heap Sort
+
+## Lexicographic Order:
+- (1, 2, 3) > (1, 1, 10)
+    1) Look at the first dimension, both have 1
+    2) Look at the second dimension, the first term has 2, and the second term has 1
+    3) Therefore first term is larger than the second term
+
+## Lexicographic Sort (Radix Sort):
+- To sort tuples, you need to sort the keys starting from the smallest dimension to the largest dimension.
+    - This means for the above example, if you were to sort it, you would look at 3 & 10, then 2 & 1, then 1 & 1.
+- KEY IDEA: Start from the least significant key.
+- The sorting algorithm that you use to sort the tuples starting from the least significant dimension to the most significant dimention MUST be a stable sorting algorithm.
+
+### Radix Sort:
+- Similar enough to lexicographic tuple sorting assume a secquence 1, 3, 55, 4
+    - First make sure that all the elements have the same number of digits:
+        - 01, 03, 55, 04
+    - Then sort the least significant numbers:
+        - 01, 03, 04, 55
+    - Work your way up and sort the more significant digits:
+        - 01, 03, 04, 55
+- NOTE: Using bucket sort makes radix sort O(dim*(n + N))
+    - Where dim is the dimension of the tuple
+    - Where n is the total number of elements
+    - Where N is the total number of buckets
