@@ -57,7 +57,7 @@ The above would be used to hash collection of elements, one example can be a wor
 - Should more than one element have the same hash code value, at a given index we can chain the elements.
     - So when we hash an element and obtain its hash code, we go to the array at that index. If there already exists an element, we simply add it to the list at that given index.
 
-- Make sure that the modulo that you select to implement your hashing function is a prime number that is CLOSEST to the size of the array you are using to store the elements. For example, if you have an array of size 10, let N be 11 since it is the closest prime number to 10.
+- Make sure that the modulo that you select for your hashing function is the size of the array you are using to store the elements. A better case is choosing an array with size that is a prime number.
 
 ## Probing (Open Addressing)
 ### Linear Probing 
