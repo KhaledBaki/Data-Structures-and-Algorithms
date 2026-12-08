@@ -49,6 +49,18 @@ With nested statements you must simply multiply the number of operations each ne
 ## Basic Naming Conventions
 - O(1) = Constant Time
 - O(log n) = Logarithmic Time
+    - All log functions "ANY BASE" are O(log n)
 - O(n) = Linear Time
 - O(n * log n) = Quasilinear Time
 - O(n^2) = Quadratic Time 
+
+## Sequences:
+### Arithmetic Progression Sum:
+```
+[n(n+1)]/2
+```
+
+### Geometic Progression Sum:
+```
+∑a^n = [a^(n+1) - 1]/(a - 1)
+```

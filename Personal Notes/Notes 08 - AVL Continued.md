@@ -25,6 +25,8 @@
 2) One child: Simply attach the child to the parent
 3) Two Children: Find the prev or next node based on in order traversal from that node, and then swap the rightmost of the left subtree, or the leftmost from the right subtree. Swap the two, and then delete the one you intended to delete. Then from the place that you deleted, keep checking that the ancestors are balenced until you find the imbalanced node.
 
+IMPORTANT: When deleting, you continue to check the ancestors for any imbalencment UP UNTIL the root node!
+
 ### How to Update the Height
 - You update the height of the root of the given subtree after each time you do the rebalancing algorithm: 
 height(node) = max(height(node.left), height(node.right)) + 1

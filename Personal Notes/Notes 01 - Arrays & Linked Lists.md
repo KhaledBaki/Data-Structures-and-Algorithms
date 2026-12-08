@@ -21,3 +21,10 @@
 - Easy to insert at the tail, and easy to delete the last node since we know the node before the last node
 - Take up more memory than singly linked lists
 - Dynamic structure
+
+## Doubling Trick
+- When you need to resize the array, overall it takes O(1) to insert an element into the array.
+- It takes O(n) to insert n elements
+- Resizing takes O(n)
+
+- IMPORTANT: With some magic it all turns out to be O(1) for inserting!
