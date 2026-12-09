@@ -25,7 +25,7 @@
 
 ### Heap insertion
 - The worst case of the up-heap bubbling it is the height of the tree so O(log n)
-- Insert the node at the bottom right most height and then swap untilthe property of the heap tree satisfies
+- Insert the node at the last external index (left skewed) and then swap up until the property of the heap tree satisfies or until you reach the root node.
 
 
 ### Heap Construction
