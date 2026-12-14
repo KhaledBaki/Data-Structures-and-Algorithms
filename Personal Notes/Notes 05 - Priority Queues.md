@@ -7,8 +7,8 @@
     - That means that the root is the largest element
 - We can use a heap to implement a priority queue,
 
-- A heap can be implemented with an array nicely WITH A COMPLETE Tree
-    - Complete tree is perfect until the n - 1 height, and everything below is left most.
+- A heap can be implemented with an array nicely WITH A COMPLETE binary Tree
+    - A Complete binary tree is perfect until the n - 1 height, and everything past the n - 1 height is left skewed.
 
     - The node itself is at index i
         - In an array the child index is Left child: 2i + 1, Right child: 2i + 2
@@ -25,7 +25,7 @@
 
 ### Heap insertion
 - The worst case of the up-heap bubbling it is the height of the tree so O(log n)
-- Insert the node at the bottom right most height and then swap untilthe property of the heap tree satisfies
+- Insert the node at the last external index (left skewed) and then swap up until the property of the heap tree satisfies or until you reach the root node.
 
 
 ### Heap Construction
