@@ -125,6 +125,29 @@ public abstract class BinaryTree<genericType extends Comparable<genericType>>{
         return Math.max(getHeight(root.leftSibling), getHeight(root.rightSibling)) + 1;
     }
 
+    
+    public boolean search(genericType element){
+
+        TreeNode<genericType> current = root;
+
+        while(current != null){
+
+            if (element.compareTo(current.element) == 0){
+                return true;
+            }
+            
+            else if (element.compareTo(current.element) < 0) {
+                current = current.leftSibling;
+            }
+
+            else {
+                current = current.rightSibling;
+            }
+        }
+        return false;
+    }
+
+
     public void insert(genericType element){
 
         if (root == null){
