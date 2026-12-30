@@ -38,3 +38,6 @@ You are welcome to explore the repository and use it as a learning resource. How
 07) Priority Queue - Heap
 
 ## More to be Added
+- BFS & DFS
+- Sorting Algorithms
+- Dijkstras
