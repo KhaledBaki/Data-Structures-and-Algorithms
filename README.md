@@ -36,3 +36,8 @@ You are welcome to explore the repository and use it as a learning resource. How
     - Implemented With Linked Structure
 06) Binary Trees
 07) Priority Queue - Heap
+
+## More to be Added
+- BFS & DFS
+- Sorting Algorithms
+- Dijkstras
