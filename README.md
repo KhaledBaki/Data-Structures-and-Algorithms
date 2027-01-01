@@ -41,6 +41,5 @@ You are welcome to explore the repository and use it as a learning resource. How
     - Selection Sort
 
 ## More to be Added
-- BFS & DFS
 - Sorting Algorithms
 - Dijkstras
